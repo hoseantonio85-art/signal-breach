@@ -1,5 +1,16 @@
 # Android / RuStore v1 — дорожная карта
 
+## АКТУАЛЬНО — 2026-11-29: контрольное обновление перед RuStore
+
+- [x] PR #21 (release CI) и PR #23 (1.0.0) объединены. [Production 1.0.0](https://github.com/hoseantonio85-art/signal-breach/actions/runs/46186692753) подписана отдельным постоянным ключом владельца, сертификат совпал, Android package `com.hoseantonio85.signalbreach`, code `1000000`. Исходный коммит `7cdac554`; [архив APK](https://github.com/hoseantonio85-art/signal-breach/actions/runs/46186692753/artifacts/15280255812) доступен до 2026-12-05. Сохранить локально.
+- [x] Отзыв владельца по установленной production 1.0.0: «вроде нормально всё. до первого релиза видимо правок не будет.» Это предварительная проверка, не полный документированный QA.
+- **Решение:** feature freeze до первого релиза. Никаких новых механик, UX, рекламы, backend, Kotlin или рефакторинга; только блокирующие ошибки, если найдутся.
+- [ ] Контрольная версия `1.0.1 / versionCode 1000001` подготовлена в main: изменены только версии package/lock и документация. Запустить вручную [RuStore release candidate](https://github.com/hoseantonio85-art/signal-breach/actions/workflows/rustore-release.yml) из main. Проверить подпись тем же production сертификатом, скачать APK. Не публиковать автоматически.
+- [ ] Установить 1.0.1 **поверх** установленной production 1.0.0, без удаления; проверить сохранность кампании, незавершённой партии и настроек. Не считать upgrade QA успешным до подтверждения владельца. Предпочтительный первый магазинный выпуск — проверенная 1.0.1, если тест успешен.
+- [ ] Скриншоты реального Android, контакты, декларации, карточка RuStore, отдельно согласованная отправка на модерацию. **Публикации пока нет.**
+- Долгосрочно: [Kotlin #18](https://github.com/hoseantonio85-art/signal-breach/issues/18), [backend #22](https://github.com/hoseantonio85-art/signal-breach/issues/22), реклама — отдельное исследование после v1. Актуальный live статус: [issue #7](https://github.com/hoseantonio85-art/signal-breach/issues/7). Ключ и пароли не записывать в Git.
+
+
 ## Актуально 2026-11-13 — release-инфраструктура в main
 - [x] Изолированный RuStore release CI и signing через [PR #21](https://github.com/hoseantonio85-art/signal-breach/pull/21) объединены с `main`. Pages и Android debug CI после merge успешны; игровая версия в `main` остаётся `0.2.12`.
 - [ ] [Draft PR #23](https://github.com/hoseantonio85-art/signal-breach/pull/23) — отдельный кандидат `1.0.0` с Android `versionCode=1000000` и тем же `applicationId`. Подготовить и проверить CI, затем согласовать merge до подписания.
