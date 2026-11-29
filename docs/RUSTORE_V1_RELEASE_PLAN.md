@@ -1,6 +1,16 @@
 # SIGNAL//BREACH — план первого релиза RuStore (v1)
 
-## АКТУАЛЬНО — 2026-11-29: контрольное обновление перед RuStore
+## АКТУАЛЬНО — 2026-11-29: контрольное обновление подтверждено, подготовка карточки RuStore
+
+- [x] Подписаны production 1.0.0 и 1.0.1 одним постоянным ключом. [CI 1.0.1](https://github.com/hoseantonio85-art/signal-breach/actions/runs/46261169409) успешен; проверены package `com.hoseantonio85.signalbreach`, versionCode `1000001`, подпись. Исходный коммит `ca364171`.
+- [x] Владелец после контрольного обновления 1.0.0 → 1.0.1 сообщил: «прогресс сохранён». Основной upgrade gate пройден на устройстве владельца. Отдельного подтверждения каждого сценария (активная партия, язык, звук) не получено; не выдавать это за исчерпывающий QA.
+- Предложенный первый магазинный выпуск — **1.0.1**. [Подписанный APK (ZIP)](https://github.com/hoseantonio85-art/signal-breach/actions/runs/46261169409/artifacts/15310515590), доступен до 2026-12-06. Сохранить файл локально; не пересобирать без необходимости. [Иконка 512×512](https://github.com/hoseantonio85-art/signal-breach/actions/runs/46261169409/artifacts/15310625319). 
+- Feature freeze сохраняется: никаких новых функций, рекламы, Kotlin или backend до релиза.
+- [ ] Следующий этап — [карточка RuStore](RUSTORE_STORE_LISTING_DRAFT.md), реальные скриншоты 1.0.1, подтверждение правообладателя/контакта, декларации данных и возраста, проверка офлайн/сетевой активности, утверждение privacy notice. Отправка на модерацию только с отдельного согласия владельца. **Игра ещё не опубликована.**
+- [Релизная задача #7](https://github.com/hoseantonio85-art/signal-breach/issues/7) — live-статус. Долгосрочные планы: [Kotlin #18](https://github.com/hoseantonio85-art/signal-breach/issues/18), [backend #22](https://github.com/hoseantonio85-art/signal-breach/issues/22), реклама — после v1.
+
+
+## ИСТОРИЯ — 2026-11-29: подготовка контрольного обновления
 
 - [x] PR #21 (release CI) и PR #23 (1.0.0) объединены. [Production 1.0.0](https://github.com/hoseantonio85-art/signal-breach/actions/runs/46186692753) подписана отдельным постоянным ключом владельца, сертификат совпал, Android package `com.hoseantonio85.signalbreach`, code `1000000`. Исходный коммит `7cdac554`; [архив APK](https://github.com/hoseantonio85-art/signal-breach/actions/runs/46186692753/artifacts/15280255812) доступен до 2026-12-05. Сохранить локально.
 - [x] Отзыв владельца по установленной production 1.0.0: «вроде нормально всё. до первого релиза видимо правок не будет.» Это предварительная проверка, не полный документированный QA.
